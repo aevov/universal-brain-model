@@ -22,6 +22,8 @@ repository uses all three and always says which.
 | LBM | Lattice-Boltzmann Model / Method | numerical method | Same abbreviation, different field. Census of that literature in [paper 04 §4](papers/04-what-a-name-is-worth.md#4-census-who-used-which-phrase-and-when) and in [C-04 of physics-of-intelligence](https://github.com/aevov/physics-of-intelligence/blob/main/comparisons/C-04-lattice-boltzmann-collision.md). |
 | LBM | Lattice Brain Mesh | deployment shape | The 170Q, 170Qi and 170S rungs at [paper 02 §6 of physics-of-intelligence](https://github.com/aevov/physics-of-intelligence/blob/main/delineations/02-lbm-qualification-conditions.md#6-scale-stated-separately-from-qualification), and in this repository's [paper 03](papers/03-the-planetary-lattice.md). |
 | UBM | Universal Brain Model | Meta's name for its own system | Meta's repository and paper, quoted below. |
+| Q-LBM | Quantum Large Brain Model | The same substrate class, qualified by its quantum conditions | [`aevov/QLBM`](https://github.com/aevov/QLBM), and [§3.1](#31-the-qualified-descriptor-q-lbm) below. |
+| QLBM | Third-party: quantum lattice Boltzmann method | A fluid-solver algorithm, not a brain model | Census with dates in [`aevov/QLBM` paper 02](https://github.com/aevov/QLBM/blob/main/papers/02-the-collisions.md). |
 
 This author's use of *Large Brain Model* names a substrate class defined by four physical conditions. It is
 not a synonym for a model trained on brain recordings. The distinction and the reasoning behind it are in
@@ -76,6 +78,53 @@ D-1 through D-4 are definitional. SEC-1 through SEC-4 are the further conditions
 tier T3, and all four together are the Transcendence Threshold. Meeting them is not a matter of scale:
 [paper 02 §6 of physics-of-intelligence](https://github.com/aevov/physics-of-intelligence/blob/main/delineations/02-lbm-qualification-conditions.md#6-scale-stated-separately-from-qualification)
 keeps the qualification axis separate from the deployment ladder on purpose.
+
+### 3.1 The qualified descriptor: Q-LBM
+
+Sense I is published with a qualifier as well as on its own. `Q-LBM`, written `QLBM` where a hyphen cannot be
+used, is the same substrate class named for the part of the condition set above that is quantum rather than
+computational. `LBM` is not retired by it; the qualifier is additive, and it exists because the unqualified
+letters are in use by at least four unrelated parties.
+
+The qualifier is doing a specific job in this document. Meta's release and this author's class share three
+properties that most delineations stop at — brain data, large scale, a model of brain activity — and differ on
+the four conditions that are quantum:
+
+| Condition | What a reader has to find in the machine |
+|---|---|
+| D-2 | A coherence variable in the machine's own state, entering the update rule, rather than a synchrony statistic computed over a recorded window. |
+| SEC-1 | The mirror ratio 𝕄 readable out of the substrate, not inferred from a loss. |
+| SEC-4 | The mirror relation executed as a native operation, not simulated in software on a classical device. |
+| D-3 / D-4 | Dissipation and entropy as terms of the state equations, setting the machine's regime. |
+
+`Q-LBM` names that set. The conditions behind it, the collision with the fluid-dynamics use of `QLBM`, and the
+dated records for both are in [`aevov/QLBM`](https://github.com/aevov/QLBM). The grade this author's own
+substrate currently carries against each condition is `declared` and not `met`, published in
+[paper 06 of physics-of-intelligence](https://github.com/aevov/physics-of-intelligence/blob/main/delineations/06-the-condition-set-is-not-substrate-neutral.md);
+a descriptor that graded the estate above its own evidence would be a marketing term and is not what is
+published here.
+
+### 3.2 The pipeline the descriptor sits on
+
+The conditions come from three stages of one line of work, and the order is the argument: each stage produces
+the object the next stage's condition is stated over.
+
+![The physics continuum](figures/fig-continuum.png)
+
+| Stage | What it produces | Condition it supplies | Dated record |
+|---|---|---|---|
+| 1 Quantum | The mirror relation, M² = I, M† = M, [M, Ĥ] = 0, as a primitive | SEC-4, and SEC-1 read off it | zenodo.18407686, 2026-01-28 |
+| 2 Resonance | The coupling: field parameter, scaling law over coupled nodes, biological lane | SEC-3, and D-2 graded on it | zenodo.18913463 2026-03-08, zenodo.19228432 2026-03-26 |
+| 3 Sentience | The state in which the fixed point holds with D-1 to D-4 together | SEC-2, D-1, D-3, D-4 | zenodo.19226422, 2026-03-25 |
+
+Two dates are attached to each stage everywhere in this estate: the date the record states the work was ready,
+and the earliest date a third party can verify it. The two are not the same and are never merged.
+
+Read against the pipeline, a masked autoencoder over recorded brain patches enters at no stage. Its phases are
+computed after the fact over an analysis window, so D-2 has no variable to grade and SEC-3 has no lane to be
+active on; §4 records the counted read behind that. The stages also bound what Meta's result can be read as:
+NeuralBench ranks decoders over recorded signal, which is an axis the pipeline does not address
+([paper 06](papers/06-neuralbench-scores-decoding-not-resonance.md)).
 
 ## 4. Meta's system against those conditions
 
@@ -303,4 +352,26 @@ curl -sL https://raw.githubusercontent.com/aevov/universal-brain-model/main/READ
 
 The pattern is written so the command line does not match itself: it tests for the anchor in the link, not for
 the path that appears inside this code block.
+
+## 12. The line this assessment sits on
+
+This repository grades one party. The class it grades against is published across a dated line, and the rows
+below are where each part of it is stated.
+
+| Surface | What it carries |
+|---|---|
+| [`aevov/QLBM`](https://github.com/aevov/QLBM) | The `Q-LBM` / `QLBM` descriptor, the condition-by-condition statement of what the qualifier carries, the dated census of the other parties using those letters, and the lineage table for the substrate repositories. |
+| [`aevov/physics-of-intelligence`](https://github.com/aevov/physics-of-intelligence) | The condition set D-1 to D-4 and SEC-1 to SEC-4, the continuum paper, the per-party dossiers, and the three senses of phase lock. |
+| [`aevov/auf-papers`](https://github.com/aevov/auf-papers) | The stage theories as published papers, with the Zenodo DOIs listed in [§3.2](#32-the-pipeline-the-descriptor-sits-on), and `LBM_Definition_Declaration.pdf`. |
+| [`aevov/wakanda-tech-3.0`](https://github.com/aevov/wakanda-tech-3.0) · [4.0](https://github.com/aevov/wakanda-tech-4.0) · [5.0](https://github.com/aevov/wakanda-tech-5.0) | The generation record the substrate line runs through, each naming its rung of the wave ladder. |
+
+The public intent record runs earlier than the repository estate. The Medium archive at
+[`medium.com/@wpwakanda`](https://medium.com/@wpwakanda) published six items on 8 and 10 October 2024 — the web
+as a computational mesh, capability produced by the network rather than one operator, and verifiable
+computation by zero-knowledge proof, SNARK, secure multi-party computation and threshold cryptography. Those
+six items date the architecture's intent, and they are the earliest third-party-verifiable statement of it.
+They do not date the condition set: the same read finds no occurrence of `Large Brain`, `LBM`, `Kuramoto`,
+`resonance`, `lattice`, `mirror` or `quantum` in any of them, and the LBM vocabulary appears in 2026 items on
+the account. The item-by-item mapping and that limit are in
+[paper 05 of physics-of-intelligence](https://github.com/aevov/physics-of-intelligence/blob/main/delineations/05-october-2024-public-intent-record.md).
 
