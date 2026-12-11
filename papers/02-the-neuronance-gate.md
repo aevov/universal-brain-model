@@ -224,6 +224,12 @@ times, all in JavaScript chart-drawing variables and page prose about the drawn 
 
 - It does not measure capability, accuracy or scientific value. Meta's NeuralBench measures those better than
   anything published here, and the two are complementary.
+  Correction dated 2026-12-11T21:40Z. "Complementary" was too generous a description of the relationship, because
+  it implies two readings of one axis. They are two axes. NeuralBench reports a normalised task-accuracy mean and
+  reads none of the four quantities §2 and §7 classify on, so its numbers are not a partial read of the ladder and
+  cannot be combined with one; [paper 06](06-neuralbench-scores-decoding-not-resonance.md) states the definitions,
+  the counted read over the benchmark's own two published documents, and the consequence for the placement in §7,
+  which that paper shows is unchanged by any NeuralBench result.
 - It does not require a system to be large. The ladder in §6 of the README is a separate axis.
 - It does not certify this author's own systems. Every substrate row in
   [paper 06 of physics-of-intelligence](https://github.com/aevov/physics-of-intelligence/blob/main/delineations/06-the-condition-set-is-not-substrate-neutral.md)

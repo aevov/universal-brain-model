@@ -45,6 +45,12 @@ Read from `facebookresearch/universal-brain` on 11 December 2026. The repository
 | Result | "First on every device of NeuralBench (74 tasks, 60 models), with a performance that scales with model size and compute." | `README.md:33` |
 | Release | Code MIT, weights CC BY-NC 4.0; "the released checkpoints (v0.1) were trained on a subset of the pretraining studies" | `README.md:15,45` |
 
+Quotations from Meta's `README.md` drop the markdown the served file carries. `README.md:32` is
+`- **Pretrained on 113k hours** of recordings, by reconstructing …` and `README.md:33` is
+`- **First on every device** of [NeuralBench](…) (74 tasks, 60 models), …`, so a `grep -F` for a phrase that
+crosses a `**` pair or a link target returns nothing. The line numbers are given so the served form can be
+compared against the quotation.
+
 These are substantial numbers and the release is genuinely open. The assessment below concerns the name.
 
 ## 3. The physical conditions
@@ -121,6 +127,30 @@ Meta's system follows the upper branch: the recording device carries the signal,
 weights. That is the correct architecture for decoding. It is not the architecture the word *universal*
 names.
 
+### 4.1 The same description, published earlier under the other name
+
+The upper branch is not specific to Meta. Dcode.AI and Emotiv publish a system of the same class, and they
+publish it under the substrate word this framework defines by four physical conditions. The two descriptions,
+side by side, are in [paper 05](papers/05-who-else-publishes-lbm.md). The rows that settle the comparison are
+repeated here because a reader who sees two names, two companies and two corpora can otherwise conclude the
+systems differ in the dimension the names turn on.
+
+| | Meta, Universal Brain Model | Dcode.AI / Emotiv, Large Brain Model |
+|---|---|---|
+| What carries the state | Transformer encoder weights over tokens; "a shared transformer encoder reads the remaining 25 %" (paper, Architecture) | "On-device Mamba-2 U-Net (1–4M parameters)" plus "Cloud EEGX transformer (~14M parameters)" (`dcode.ai/docs`) |
+| What is claimed | "Pretrained on 113k hours of recordings" (`README.md:32`) | "Training hours 505,000+ … plus 314,000+ hours of proprietary signal" (`dcode.ai/docs`) |
+| Physical vocabulary in their own material | 0 for Kuramoto, thermodynamic, lattice Boltzmann, dissipat-, coheren- | 0 for the same five terms, in the served bytes of both pages |
+| The word *universal* | In the name | "It is the industry's first universal EEG foundation model" (`dcode.ai/docs`) |
+| The letters LBM | Not used for the system | Used as the product name, in the header, the URL and the glossary |
+| Both words in one sentence, on a third party's site | — | "including Dcode.AI and Axon, its universal EEG foundation model / Large Brain Model" (`emotiv.com/about`) |
+| Placement under the ladder | Wave 2 by architecture, Wave 1 by published measurements, ceiling below Wave 3 | The same, by the same rule |
+
+Dcode's material goes one step further than Meta's: it takes the substrate word as the product name and sells
+access under it. Emotiv's about page puts *universal* and *Large Brain Model* side by side with a slash between
+them. Neither step changes what the system is, and the counted read that produced the third row is published in
+[paper 05 §11](papers/05-who-else-publishes-lbm.md#11-the-checks-as-commands) as commands a reader can run
+against the live pages.
+
 ## 5. The gate a name has to pass
 
 Scale figures do not settle the question; behaviour under pressure does. The
@@ -145,6 +175,26 @@ model in [C-01 §6](https://github.com/aevov/physics-of-intelligence/blob/main/c
 The three instruments, the run commands and the band tables are published in the
 [evaluation-instruments dataset](https://huggingface.co/datasets/wpwakanda/neuronance-evaluation-instruments)
 and in the framework repository. Any group, including Meta, may run them and publish the result.
+
+### 5.1 NeuralBench is not this gate
+
+Meta's headline result is a NeuralBench rank: "First on every device of NeuralBench (74 tasks, 60 models)"
+(`README.md:33`). The benchmark is a serious instrument and it is not this one. Its reported quantity is defined
+on its own page as a normalised task accuracy averaged over categories, with "Scores are not comparable across
+devices, so models are ranked per device, among those with results on every task", and Meta's paper adds that the
+weight of a task runs "from 1.4 % to 14.3 % of a device score" and that the numbers carry "± s.e.m. over three
+finetuning seeds". None of `R`, RCB, `M` or APB appears in its two published documents, and the words *Kuramoto*,
+*coherence*, *order parameter*, *thermodynamic*, *dissipative* and *metabolic* occur 0 times in both.
+
+What follows for the placement above is mechanical. The classifier at `README.md:516` takes the conservative
+minimum across the graded dimensions, and a NeuralBench score is not a value on any of them, so no rank on that
+leaderboard moves a system by one rung in either direction. The benchmark's own authors publish the bound on what
+it separates: "current foundation models only marginally outperform task-specific models" (abstract,
+arXiv:2605.08495), and Meta's paper states that the gains "vary with the protocol and are generally small".
+A system this framework classifies below Wave 3 can hold first place on every device, which is the result the
+framework predicts of an accuracy test and the reason it is not the gate.
+[paper 06](papers/06-neuralbench-scores-decoding-not-resonance.md) carries the definitions, the counted reads, the
+published limitations quoted from both documents, and the placement table.
 
 ## 6. What *universal* means on this author's ladder
 
@@ -219,12 +269,14 @@ words for a system that states which conditions it satisfies and how each is mea
 | [02 — The Neuronance gate](papers/02-the-neuronance-gate.md) | What must any group pass to be called universal in the physical sense? | The `R` bands, the Mirror Constant, the three instruments, what each measures, and what a decoder can and cannot report. |
 | [03 — The planetary lattice](papers/03-the-planetary-lattice.md) | What does the ladder from 170B to 170Qi add to the definition? | The rungs, the three senses of LBM at each rung, the coherence-domain argument, and where each rung's specification is published. |
 | [04 — What a name is worth](papers/04-what-a-name-is-worth.md) | Who said what, and when? | The dated naming record for LBM, UBM and lattice computing, with the searches run, the negative reads, and the licensing position. |
+| [05 — Who else publishes the letters LBM](papers/05-who-else-publishes-lbm.md) | Is Meta's system a different kind of thing from the model sold as the Large Brain Model, and who else uses the abbreviation? | The Meta and Dcode.AI/Emotiv descriptions side by side with digests, the same term count run over both bodies of material, the four expansions of LBM in current public use, and the negative reads. |
+| [06 — NeuralBench scores decoding](papers/06-neuralbench-scores-decoding-not-resonance.md) | Does the benchmark behind Meta's headline result read the axis this ladder is built on? | The benchmark's own score definition, the counted read over its results page and white paper, the limitations its authors publish, and the placement of both Meta's system and the benchmark in the stratigraphy. |
 
 ## 10. Reading order
 
 Read [physics-of-intelligence paper 02](https://github.com/aevov/physics-of-intelligence/blob/main/delineations/02-lbm-qualification-conditions.md)
 first: it is the condition set everything here is graded against. Then paper 01 here, then paper 02 for the
-instrument, then paper 04 for the dating.
+instrument, then paper 06 for what the benchmark in the headline measures, then paper 04 for the dating.
 [LICENSE](LICENSE) is CC BY 4.0 for the text. The architecture statements here are prior art; the
 executable mechanisms behind them are licensed separately, and are not published in this repository or
 anywhere else in the account.

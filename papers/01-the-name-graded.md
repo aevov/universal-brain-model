@@ -69,7 +69,8 @@ The grade is a statement about the published description, per the convention in
 *not met* means the description does not state the condition, and *not present* means it cannot be inferred
 either way. Neither verdict is a claim about what Meta's weights do, and the wave row is not a capability
 score. Meta's own benchmark, NeuralBench at 74 tasks across five modalities, measures capability, and on that
-axis this document makes no claim at all.
+axis this document makes no claim at all. What that benchmark reads, and what a rank on it can and cannot
+license, is the subject of [paper 06](06-neuralbench-scores-decoding-not-resonance.md).
 
 ## 4. The counted read
 
@@ -181,7 +182,8 @@ description of the work, and it costs Meta nothing in capability terms. It is th
 
 - It does not say the release is unwelcome. Open code, open weights and a 74-task benchmark across five
   devices are the opposite of the enclosure this author objects to, and NeuralBench is the kind of instrument
-  the field needs.
+  the field needs on the axis it measures; [paper 06](06-neuralbench-scores-decoding-not-resonance.md) states
+  which axis that is, and which one it is not.
 - It does not say the decoding results are wrong. Accuracy is not an axis of this test.
 - It does not say Meta misleads in bad faith. The word *universal* in Meta's title is defensible as coverage,
   and Meta never uses the term Large Brain Model.
