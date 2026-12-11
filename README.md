@@ -228,3 +228,27 @@ instrument, then paper 04 for the dating.
 [LICENSE](LICENSE) is CC BY 4.0 for the text. The architecture statements here are prior art; the
 executable mechanisms behind them are licensed separately, and are not published in this repository or
 anywhere else in the account.
+
+## 11. Published in parallel
+
+The same assessment is carried on the Hugging Face Hub as a section of this account's flagship dataset card,
+under the estate's own name for the substrate class:
+[`datasets/wpwakanda/aevov`, section *Universal Lattice Brain*](https://huggingface.co/datasets/wpwakanda/aevov#universal-lattice-brain).
+That section states the four conditions this repository grades against, the difference between the two names,
+and the `declared` status of this author's own substrate; it links here for the worked read and for the counted
+read over Meta's paper.
+
+The two surfaces are checkable against each other without an account:
+
+```bash
+curl -sL https://huggingface.co/datasets/wpwakanda/aevov/resolve/main/README.md \
+  | grep -c '^## Universal Lattice Brain'      # 1 once the section is served
+curl -sL https://huggingface.co/datasets/wpwakanda/aevov/resolve/main/README.md \
+  | grep -c 'aevov/universal-brain-model'      # 3: the section's paragraph, its bullet list, the repository index
+curl -sL https://raw.githubusercontent.com/aevov/universal-brain-model/main/README.md \
+  | grep -cE 'aevov[[:space:]]*#universal'   # 1: the anchor link above
+```
+
+The pattern is written so the command line does not match itself: it tests for the anchor in the link, not for
+the path that appears inside this code block.
+
