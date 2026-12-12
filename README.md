@@ -379,6 +379,15 @@ SHA-256, with the differences between those copies listed rather than reconciled
 etymological sense the copy carrying the definition supplies. The grading in §3 runs on the conditions, not on
 those sentences, and that record supplies no premise to this assessment.
 
+This repository's own name question is carried as a separate Space,
+[`spaces/wpwakanda/large-brain-model`](https://huggingface.co/spaces/wpwakanda/large-brain-model), read on
+12 December 2026. It states the substrate class the two names collide over, prints the seven rungs of the wave
+scale from the estate's ladder manifest, places the EEG-derived systems sold under a brain-model label on a rung
+rather than treating the label as a modality, and carries the cognition and psychological-wellbeing conditions the
+estate attaches to that class. Every figure there is read from a file that build opens, and each page footer prints
+the digest of the record set, so a published number traces to the line it came from. That Space links here for the
+worked grade against the conditions; it adds no premise to §3.
+
 ## 12. The line this assessment sits on
 
 This repository grades one party. The class it grades against is published across a dated line, and the rows
