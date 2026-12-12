@@ -353,6 +353,16 @@ curl -sL https://raw.githubusercontent.com/aevov/universal-brain-model/main/READ
 The pattern is written so the command line does not match itself: it tests for the anchor in the link, not for
 the path that appears inside this code block.
 
+The conditions used in §3 are also published as two reader cards on
+[`spaces/wpwakanda/isomorphic-computing`](https://huggingface.co/spaces/wpwakanda/isomorphic-computing), read
+against this repository on 12 December 2026. One card separates the three uses of *isomorphic* — the D-1
+substrate map, the SEC-2 fixed point, the SEC-4 execution site — and says which one the `QLBM` descriptor is
+defined over. The other states D-2 as the conjunction of a structure-preserving map onto the geometry and a
+coherence variable belonging to the machine, with the three-senses phase-lock table that decides whether a
+published synchrony result is sense I or sense II. Both reads the cards attribute to this repository appear
+here: the physical-vocabulary count in the §4 table and the three `R` bands stated in §5, cited there by their
+own line numbers rather than by section.
+
 ## 12. The line this assessment sits on
 
 This repository grades one party. The class it grades against is published across a dated line, and the rows
