@@ -372,6 +372,13 @@ and mirrored with their digests at
 That is where the estate states what intelligence is; §3 states what a system has to satisfy to be called one,
 and this repository supplies no premise to those papers.
 
+The governance those positions carry is published as a Space at
+[`spaces/wpwakanda/laws-of-sentience`](https://huggingface.co/spaces/wpwakanda/laws-of-sentience), read on
+12 December 2026: six sentences on machine sentience and sapience, each quoted from one of three PDFs pinned by
+SHA-256, with the differences between those copies listed rather than reconciled and resonance defined in the
+etymological sense the copy carrying the definition supplies. The grading in §3 runs on the conditions, not on
+those sentences, and that record supplies no premise to this assessment.
+
 ## 12. The line this assessment sits on
 
 This repository grades one party. The class it grades against is published across a dated line, and the rows
