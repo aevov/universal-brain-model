@@ -363,6 +363,15 @@ published synchrony result is sense I or sense II. Both reads the cards attribut
 here: the physical-vocabulary count in the §4 table and the three `R` bands stated in §5, cited there by their
 own line numbers rather than by section.
 
+The conditions used in §3 formalise a position stated elsewhere. The seven papers are in
+[`aevov/philosophy-of-intelligence`](https://github.com/aevov/philosophy-of-intelligence), rendered as twelve
+pages at
+[`spaces/wpwakanda/philosophy-of-intelligence`](https://huggingface.co/spaces/wpwakanda/philosophy-of-intelligence)
+and mirrored with their digests at
+[`datasets/wpwakanda/philosophy-of-intelligence-papers`](https://huggingface.co/datasets/wpwakanda/philosophy-of-intelligence-papers).
+That is where the estate states what intelligence is; §3 states what a system has to satisfy to be called one,
+and this repository supplies no premise to those papers.
+
 ## 12. The line this assessment sits on
 
 This repository grades one party. The class it grades against is published across a dated line, and the rows
@@ -371,6 +380,7 @@ below are where each part of it is stated.
 | Surface | What it carries |
 |---|---|
 | [`aevov/QLBM`](https://github.com/aevov/QLBM) | The `Q-LBM` / `QLBM` descriptor, the condition-by-condition statement of what the qualifier carries, the dated census of the other parties using those letters, and the lineage table for the substrate repositories. |
+| [`aevov/philosophy-of-intelligence`](https://github.com/aevov/philosophy-of-intelligence) | The seven position papers that the condition set formalises, with the lineage record naming Ifá cosmology as the root, the attribution record, and the gate clause that grades the direction of the derivation. Created 2026-12-12T04:29:33Z, read from the GitHub REST API. |
 | [`aevov/physics-of-intelligence`](https://github.com/aevov/physics-of-intelligence) | The condition set D-1 to D-4 and SEC-1 to SEC-4, the continuum paper, the per-party dossiers, and the three senses of phase lock. |
 | [`aevov/auf-papers`](https://github.com/aevov/auf-papers) | The stage theories as published papers, with the Zenodo DOIs listed in [§3.2](#32-the-pipeline-the-descriptor-sits-on), and `LBM_Definition_Declaration.pdf`. |
 | [`aevov/wakanda-tech-3.0`](https://github.com/aevov/wakanda-tech-3.0) · [4.0](https://github.com/aevov/wakanda-tech-4.0) · [5.0](https://github.com/aevov/wakanda-tech-5.0) | The generation record the substrate line runs through, each naming its rung of the wave ladder. |
