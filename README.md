@@ -388,6 +388,17 @@ estate attaches to that class. Every figure there is read from a file that build
 the digest of the record set, so a published number traces to the line it came from. That Space links here for the
 worked grade against the conditions; it adds no premise to §3.
 
+The quantity §3 grades has a settlement record beside it, and the two are separate documents.
+[`aevov/aevcoin`](https://github.com/aevov/aevcoin), designated 12 December 2026, pays a credential (AEV) for a
+node's verified contribution to mesh stability, and states that the weight it computes is the reputation quantity
+the AUF already defines, read at ledger scope, at
+[`paper/aevcoin-waterchain.md:174-177`](https://github.com/aevov/aevcoin/blob/ff107e81a37c5e64f5a86826f6e00c86d1a5beb2/paper/aevcoin-waterchain.md#L174-L177).
+That quantity is SEC-1's 𝕄, the mirror ratio §3 lists as observable at substrate level, so the two records read
+one quantity at different scopes: this repository asks whether a named system has it, that one defines what a mesh
+pays a node for holding it. Two limits follow. An entitlement issued under that rule says nothing about whether a
+system satisfies §3, and no row of the §4 table is read from a ledger. Separately, this repository publishes no
+supply, no emission schedule and no valuation, and does not grade that record's arithmetic.
+
 ## 12. The line this assessment sits on
 
 This repository grades one party. The class it grades against is published across a dated line, and the rows
