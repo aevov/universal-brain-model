@@ -399,6 +399,24 @@ pays a node for holding it. Two limits follow. An entitlement issued under that 
 system satisfies §3, and no row of the §4 table is read from a ledger. Separately, this repository publishes no
 supply, no emission schedule and no valuation, and does not grade that record's arithmetic.
 
+The substrate class those descriptors claim carries a platform designation of its own, published as
+[`aevov/opensi`](https://github.com/aevov/opensi) and directed on 14 December 2026. Its
+[`DESIGNATION.md`](https://github.com/aevov/opensi/blob/ec442ce2111a04d607ee997af6a224718d6d098e/DESIGNATION.md)
+is read at commit `ec442ce2111a04d607ee997af6a224718d6d098e` as 3,901 bytes hashing to sha256
+`8c131ce544d0ce36a6770ad023556a11e17b3d652fba2472f3130a9f7d55f421`; the copy served from
+`https://raw.githubusercontent.com/aevov/opensi/main/DESIGNATION.md` read the same 3,901 bytes and the same digest
+on 14 December 2026. The same record is carried as pages at
+[`spaces/wpwakanda/opensi`](https://huggingface.co/spaces/wpwakanda/opensi), served as
+[`index.html`](https://wpwakanda-opensi.static.hf.space/index.html) and
+[`conditions.html`](https://wpwakanda-opensi.static.hf.space/conditions.html). The two records name different
+layers. The `LBM` and `UBM` descriptors used above name a model class and the conditions a system of that class
+must satisfy; Open SI names the substrate class those records claim. The designations are orthogonal and neither
+imports the other's claim: no grade in §4 is read from the designation, the condition set §3 grades against is the
+one published in physics-of-intelligence paper 02 and cited in that section, and the designation adds nothing to
+either. What it publishes is a definition with a status printed on every row of its own condition record, not an
+enforceable exclusion, and it states there that general, commercial and political use of the words "open" and "SI"
+by others is not contested.
+
 ## 12. The line this assessment sits on
 
 This repository grades one party. The class it grades against is published across a dated line, and the rows
